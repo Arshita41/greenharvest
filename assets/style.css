@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 8%;
+  background: rgba(27, 94, 32, 0.95);
+  z-index: 10;
+}
+
+.logo {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.navbar nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 24px;
+}
+
+.navbar nav a:hover {
+  color: #c5e1a5;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 8%;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+              linear-gradient(135deg, #558b2f, #1b5e20);
+  /* Replace with your image:
+     background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("farm.jpg") center/cover no-repeat; */
+}
+
+.hero-content {
+  max-width: 700px;
+  color: #fff;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.hero-content p {
+  font-size: 1.15rem;
+  margin-bottom: 28px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 32px;
+  background: #8bc34a;
+  color: #1b5e20;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #aed581;
+}
+
+/* About Section */
+.about {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  padding: 90px 8%;
+  background: #f5f9ef;
+}
+
+.about-image,
+.about-text {
+  flex: 1;
+}
+
+.image-placeholder {
+  height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #c5e1a5;
+  color: #33691e;
+  font-size: 1.2rem;
+  border-radius: 12px;
+}
+
+.about-text h2 {
+  font-size: 2.2rem;
+  color: #1b5e20;
+  margin-bottom: 16px;
+}
+
+.about-text p {
+  margin-bottom: 20px;
+}
+
+.about-text ul {
+  list-style: none;
+}
+
+.about-text li {
+  padding-left: 28px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.about-text li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #558b2f;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1b5e20;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.1rem;
+  }
+
+  .about {
+    flex-direction: column;
+    padding: 60px 6%;
+  }
+}
